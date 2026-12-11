@@ -1,0 +1,150 @@
+2026-12-11 08:16:27.619 [main] DEBUG com.zaxxer.hikari.util.UtilityElf: Class org.postgresql.Driver found in Thread context class loader jdk.internal.loader.ClassLoaders$AppClassLoader@105be200
+2026-12-11 08:16:27.624 [main] DEBUG com.zaxxer.hikari.HikariConfig: JpaEffectivePool - configuration:
+2026-12-11 08:16:27.625 [main] DEBUG com.zaxxer.hikari.HikariConfig: allowPoolSuspension.............false
+2026-12-11 08:16:27.626 [main] DEBUG com.zaxxer.hikari.HikariConfig: autoCommit......................true
+2026-12-11 08:16:27.626 [main] DEBUG com.zaxxer.hikari.HikariConfig: catalog.........................none
+2026-12-11 08:16:27.626 [main] DEBUG com.zaxxer.hikari.HikariConfig: connectionInitSql...............none
+2026-12-11 08:16:27.626 [main] DEBUG com.zaxxer.hikari.HikariConfig: connectionTestQuery.............none
+2026-12-11 08:16:27.626 [main] DEBUG com.zaxxer.hikari.HikariConfig: connectionTimeout...............5000
+2026-12-11 08:16:27.626 [main] DEBUG com.zaxxer.hikari.HikariConfig: credentials.....................com.zaxxer.hikari.util.Credentials@52a33c3f
+2026-12-11 08:16:27.626 [main] DEBUG com.zaxxer.hikari.HikariConfig: credentialsProvider.............none
+2026-12-11 08:16:27.626 [main] DEBUG com.zaxxer.hikari.HikariConfig: credentialsProviderClassName....none
+2026-12-11 08:16:27.626 [main] DEBUG com.zaxxer.hikari.HikariConfig: dataSource......................none
+2026-12-11 08:16:27.626 [main] DEBUG com.zaxxer.hikari.HikariConfig: dataSourceClassName.............none
+2026-12-11 08:16:27.626 [main] DEBUG com.zaxxer.hikari.HikariConfig: dataSourceJNDI..................none
+2026-12-11 08:16:27.628 [main] DEBUG com.zaxxer.hikari.HikariConfig: dataSourceProperties............{password=<masked>, reWriteBatchedInserts=true, prepStmtCacheSqlLimit=2048, cachePrepStmts=true, prepStmtCacheSize=250}
+2026-12-11 08:16:27.628 [main] DEBUG com.zaxxer.hikari.HikariConfig: driverClassName................."org.postgresql.Driver"
+2026-12-11 08:16:27.628 [main] DEBUG com.zaxxer.hikari.HikariConfig: exceptionOverride...............none
+2026-12-11 08:16:27.628 [main] DEBUG com.zaxxer.hikari.HikariConfig: exceptionOverrideClassName......none
+2026-12-11 08:16:27.629 [main] DEBUG com.zaxxer.hikari.HikariConfig: healthCheckProperties...........{}
+2026-12-11 08:16:27.629 [main] DEBUG com.zaxxer.hikari.HikariConfig: healthCheckRegistry.............none
+2026-12-11 08:16:27.629 [main] DEBUG com.zaxxer.hikari.HikariConfig: idleTimeout.....................300000
+2026-12-11 08:16:27.629 [main] DEBUG com.zaxxer.hikari.HikariConfig: initializationFailTimeout.......1
+2026-12-11 08:16:27.629 [main] DEBUG com.zaxxer.hikari.HikariConfig: isolateInternalQueries..........false
+2026-12-11 08:16:27.629 [main] DEBUG com.zaxxer.hikari.HikariConfig: jdbcUrl.........................jdbc:postgresql://localhost:5432/jpaeffective
+2026-12-11 08:16:27.630 [main] DEBUG com.zaxxer.hikari.HikariConfig: keepaliveTime...................120000
+2026-12-11 08:16:27.630 [main] DEBUG com.zaxxer.hikari.HikariConfig: leakDetectionThreshold..........10000
+2026-12-11 08:16:27.630 [main] DEBUG com.zaxxer.hikari.HikariConfig: maxLifetime.....................1800000
+2026-12-11 08:16:27.630 [main] DEBUG com.zaxxer.hikari.HikariConfig: maximumPoolSize.................15
+2026-12-11 08:16:27.630 [main] DEBUG com.zaxxer.hikari.HikariConfig: metricRegistry..................none
+2026-12-11 08:16:27.630 [main] DEBUG com.zaxxer.hikari.HikariConfig: metricsTrackerFactory...........none
+2026-12-11 08:16:27.630 [main] DEBUG com.zaxxer.hikari.HikariConfig: minimumIdle.....................3
+2026-12-11 08:16:27.631 [main] DEBUG com.zaxxer.hikari.HikariConfig: password........................<masked>
+2026-12-11 08:16:27.631 [main] DEBUG com.zaxxer.hikari.HikariConfig: poolName........................"JpaEffectivePool"
+2026-12-11 08:16:27.631 [main] DEBUG com.zaxxer.hikari.HikariConfig: readOnly........................false
+2026-12-11 08:16:27.631 [main] DEBUG com.zaxxer.hikari.HikariConfig: registerMbeans..................false
+2026-12-11 08:16:27.631 [main] DEBUG com.zaxxer.hikari.HikariConfig: scheduledExecutor...............none
+2026-12-11 08:16:27.631 [main] DEBUG com.zaxxer.hikari.HikariConfig: schema..........................none
+2026-12-11 08:16:27.632 [main] DEBUG com.zaxxer.hikari.HikariConfig: threadFactory...................internal
+2026-12-11 08:16:27.632 [main] DEBUG com.zaxxer.hikari.HikariConfig: transactionIsolation............default
+2026-12-11 08:16:27.632 [main] DEBUG com.zaxxer.hikari.HikariConfig: username........................"postgres"
+2026-12-11 08:16:27.632 [main] DEBUG com.zaxxer.hikari.HikariConfig: validationTimeout...............5000
+2026-12-11 08:16:27.635 [main] INFO  com.zaxxer.hikari.HikariDataSource: JpaEffectivePool - Starting...
+2026-12-11 08:16:27.646 [main] DEBUG com.zaxxer.hikari.pool.PoolBase: JpaEffectivePool - Attempting to create/setup new connection (1b2d587d-b148-4406-940e-a1418621302d)
+2026-12-11 08:16:27.801 [main] DEBUG com.zaxxer.hikari.pool.PoolBase: JpaEffectivePool - Established new connection (1b2d587d-b148-4406-940e-a1418621302d)
+2026-12-11 08:16:27.803 [main] INFO  com.zaxxer.hikari.pool.HikariPool: JpaEffectivePool - Added connection org.postgresql.jdbc.PgConnection@16da476c
+2026-12-11 08:16:27.804 [main] INFO  com.zaxxer.hikari.HikariDataSource: JpaEffectivePool - Start completed.
+2026-12-11 08:16:27.906 [JpaEffectivePool:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool: JpaEffectivePool - Before cleanup stats (total=1/15, idle=1/3, active=0, waiting=0)
+2026-12-11 08:16:27.907 [JpaEffectivePool:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool: JpaEffectivePool - After  cleanup stats (total=1/15, idle=1/3, active=0, waiting=0)
+2026-12-11 08:16:27.907 [JpaEffectivePool:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase: JpaEffectivePool - Attempting to create/setup new connection (34ff5704-a4de-4579-9185-1879a7d894ea)
+2026-12-11 08:16:28.061 [JpaEffectivePool:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase: JpaEffectivePool - Established new connection (34ff5704-a4de-4579-9185-1879a7d894ea)
+2026-12-11 08:16:28.061 [JpaEffectivePool:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool: JpaEffectivePool - Added connection org.postgresql.jdbc.PgConnection@1e9fc763
+2026-12-11 08:16:28.093 [JpaEffectivePool:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool: JpaEffectivePool - After adding stats (total=2/15, idle=2/3, active=0, waiting=0)
+2026-12-11 08:16:28.093 [JpaEffectivePool:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase: JpaEffectivePool - Attempting to create/setup new connection (1988b37f-39ac-440f-8227-42792972111c)
+2026-12-11 08:16:28.135 [main] INFO  eclipselink.logging.all: EclipseLink, version: Eclipse Persistence Services - 5.0.2.v202609232232-1676bd166f61db85350f8124c9661db6e75f5e1e
+2026-12-11 08:16:28.145 [main] DEBUG eclipselink.logging.connection: connecting(DatabaseLogin(
+	platform=>PostgreSQL10Platform
+	user name=> ""
+	connector=>JNDIConnector datasource name=>null
+))
+2026-12-11 08:16:28.150 [JpaEffectivePool:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase: JpaEffectivePool - Established new connection (1988b37f-39ac-440f-8227-42792972111c)
+2026-12-11 08:16:28.151 [JpaEffectivePool:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool: JpaEffectivePool - Added connection org.postgresql.jdbc.PgConnection@1467ac13
+2026-12-11 08:16:28.156 [main] INFO  eclipselink.logging.connection: Connected: jdbc:postgresql://localhost:5432/jpaeffective
+	User: postgres
+	Database: PostgreSQL  Version: 18.3
+	Driver: PostgreSQL JDBC Driver  Version: 42.7.14
+2026-12-11 08:16:28.164 [main] DEBUG eclipselink.logging.connection: connecting(DatabaseLogin(
+	platform=>PostgreSQL10Platform
+	user name=> ""
+	connector=>JNDIConnector datasource name=>null
+))
+2026-12-11 08:16:28.164 [main] INFO  eclipselink.logging.connection: Connected: jdbc:postgresql://localhost:5432/jpaeffective
+	User: postgres
+	Database: PostgreSQL  Version: 18.3
+	Driver: PostgreSQL JDBC Driver  Version: 42.7.14
+2026-12-11 08:16:28.183 [JpaEffectivePool:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool: JpaEffectivePool - After adding stats (total=3/15, idle=3/3, active=0, waiting=0)
+2026-12-11 08:16:28.195 [main] DEBUG eclipselink.logging.connection: /file:/D:/eclipse-workspace/jpaeffective/target/classes/_jpaeffectivePU_nonJtaDataSource=872340040 login successful
+2026-12-11 08:16:28.205 [main] DEBUG eclipselink.logging.sql: ALTER TABLE public.employees DROP CONSTRAINT fk_employees_department_id
+2026-12-11 08:16:28.226 [main] DEBUG eclipselink.logging.sql: ALTER TABLE public.person_emails DROP CONSTRAINT FK_person_emails_person_id
+2026-12-11 08:16:28.228 [main] DEBUG eclipselink.logging.sql: ALTER TABLE public.person_phones DROP CONSTRAINT FK_person_phones_person_id
+2026-12-11 08:16:28.229 [main] DEBUG eclipselink.logging.sql: DROP TABLE public.persons CASCADE
+2026-12-11 08:16:28.255 [main] DEBUG eclipselink.logging.sql: DROP TABLE public.employees CASCADE
+2026-12-11 08:16:28.274 [main] DEBUG eclipselink.logging.sql: DROP TABLE public.departments CASCADE
+2026-12-11 08:16:28.285 [main] DEBUG eclipselink.logging.sql: DROP TABLE public.person_emails CASCADE
+2026-12-11 08:16:28.290 [main] DEBUG eclipselink.logging.sql: DROP TABLE public.person_phones CASCADE
+2026-12-11 08:16:28.296 [main] DEBUG eclipselink.logging.sql: DROP SEQUENCE public.person_seq
+2026-12-11 08:16:28.301 [main] DEBUG eclipselink.logging.sql: DROP SEQUENCE public.department_seq
+2026-12-11 08:16:28.313 [main] DEBUG eclipselink.logging.sql: CREATE TABLE public.persons (ID BIGINT NOT NULL, person_type char(1), active BOOLEAN NOT NULL, birthdate DATE NOT NULL, createdat timestamptz, deathdate DATE, firstname VARCHAR(255) NOT NULL, gender char(1), lastname VARCHAR(255) NOT NULL, updatedat timestamptz, VERSION BIGINT, PRIMARY KEY (ID))
+2026-12-11 08:16:28.334 [main] DEBUG eclipselink.logging.sql: CREATE TABLE public.employees (ID BIGINT NOT NULL, hiringdate DATE NOT NULL, register VARCHAR(20) NOT NULL UNIQUE, salary DECIMAL(18,2) NOT NULL, department_id BIGINT, PRIMARY KEY (ID))
+2026-12-11 08:16:28.338 [main] DEBUG eclipselink.logging.sql: CREATE TABLE public.departments (ID BIGINT NOT NULL, ACTIVE BOOLEAN NOT NULL, CODE VARCHAR(10) NOT NULL UNIQUE, CREATEDAT timestamptz, NAME VARCHAR(100) NOT NULL, UPDATEDAT timestamptz, VERSION BIGINT, PRIMARY KEY (ID))
+2026-12-11 08:16:28.342 [main] DEBUG eclipselink.logging.sql: CREATE TABLE public.person_emails (person_id BIGINT NOT NULL  /*  */ , email VARCHAR(150) NOT NULL)
+2026-12-11 08:16:28.345 [main] DEBUG eclipselink.logging.sql: CREATE TABLE public.person_phones (person_id BIGINT NOT NULL  /*  */ , phone_number VARCHAR(20) NOT NULL, phone_type char(1))
+2026-12-11 08:16:28.347 [main] DEBUG eclipselink.logging.sql: ALTER TABLE public.employees ADD CONSTRAINT fk_employees_department_id FOREIGN KEY (department_id) REFERENCES departments (ID)
+2026-12-11 08:16:28.350 [main] DEBUG eclipselink.logging.sql: ALTER TABLE public.person_emails ADD CONSTRAINT FK_person_emails_person_id FOREIGN KEY (person_id) REFERENCES public.persons (ID) ON DELETE CASCADE
+2026-12-11 08:16:28.352 [main] DEBUG eclipselink.logging.sql: ALTER TABLE public.person_phones ADD CONSTRAINT FK_person_phones_person_id FOREIGN KEY (person_id) REFERENCES public.persons (ID) ON DELETE CASCADE
+2026-12-11 08:16:28.354 [main] DEBUG eclipselink.logging.sql: CREATE SEQUENCE public.department_seq INCREMENT BY 50 START WITH 59
+2026-12-11 08:16:28.357 [main] DEBUG eclipselink.logging.sql: CREATE SEQUENCE public.person_seq INCREMENT BY 50 START WITH 59
+2026-12-11 08:16:28.358 [main] DEBUG eclipselink.logging.sql: -- Indexes to optimize frequent queries (EmployeeDAOImpl and audit filters)
+2026-12-11 08:16:28.358 [main] DEBUG eclipselink.logging.sql: CREATE INDEX IF NOT EXISTS idx_persons_active ON public.persons (active);
+2026-12-11 08:16:28.360 [main] DEBUG eclipselink.logging.sql: CREATE INDEX IF NOT EXISTS idx_persons_type ON public.persons (person_type);
+2026-12-11 08:16:28.362 [main] DEBUG eclipselink.logging.sql: CREATE INDEX IF NOT EXISTS idx_employees_salary ON public.employees (salary);
+2026-12-11 08:16:28.363 [main] DEBUG eclipselink.logging.sql: CREATE INDEX IF NOT EXISTS idx_employees_hiring_date ON public.employees (hiringdate);
+2026-12-11 08:16:28.365 [main] DEBUG eclipselink.logging.sql: -- Additional integrity constraints in the database
+2026-12-11 08:16:28.366 [main] DEBUG eclipselink.logging.sql: ALTER TABLE public.employees ADD CONSTRAINT chk_employees_salary_non_negative CHECK (salary >= 0);
+2026-12-11 08:16:28.369 [main] DEBUG eclipselink.logging.sql: -- Entering initial departments
+2026-12-11 08:16:28.370 [main] DEBUG eclipselink.logging.sql: INSERT INTO public.departments (id, version, code, name, active, createdat, updatedat) VALUES (1, 1, 'IT-001', 'Information Technology', TRUE, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP);
+2026-12-11 08:16:28.372 [main] DEBUG eclipselink.logging.sql: INSERT INTO public.departments (id, version, code, name, active, createdat, updatedat) VALUES (2, 1, 'HR-002', 'Human Resources', TRUE, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP);
+2026-12-11 08:16:28.373 [main] DEBUG eclipselink.logging.sql: INSERT INTO public.departments (id, version, code, name, active, createdat, updatedat) VALUES (3, 1, 'FIN-003', 'Finance & Accounting', TRUE, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP);
+2026-12-11 08:16:28.373 [main] DEBUG eclipselink.logging.sql: -- Inserting into the parent table (persons) - IDs 1 through 6 reserved for initial load
+2026-12-11 08:16:28.374 [main] DEBUG eclipselink.logging.sql: INSERT INTO public.persons (id, version, person_type, firstname, lastname, gender, birthdate, deathdate, active, createdat, updatedat) VALUES (1, 1, 'E', 'Carlos', 'Mendes', 'M', '1980-03-15', NULL, TRUE, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP);
+2026-12-11 08:16:28.376 [main] DEBUG eclipselink.logging.sql: INSERT INTO public.persons (id, version, person_type, firstname, lastname, gender, birthdate, deathdate, active, createdat, updatedat) VALUES (2, 1, 'E', 'Mariana', 'Costa', 'F', '1985-11-22', NULL, TRUE, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP);
+2026-12-11 08:16:28.377 [main] DEBUG eclipselink.logging.sql: INSERT INTO public.persons (id, version, person_type, firstname, lastname, gender, birthdate, deathdate, active, createdat, updatedat) VALUES (3, 1, 'E', 'Roberto', 'Almeida', 'M', '1990-07-08', NULL, TRUE, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP);
+2026-12-11 08:16:28.377 [main] DEBUG eclipselink.logging.sql: INSERT INTO public.persons (id, version, person_type, firstname, lastname, gender, birthdate, deathdate, active, createdat, updatedat) VALUES (4, 1, 'E', 'Fernanda', 'Oliveira', 'F', '1995-01-30', NULL, TRUE, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP);
+2026-12-11 08:16:28.378 [main] DEBUG eclipselink.logging.sql: INSERT INTO public.persons (id, version, person_type, firstname, lastname, gender, birthdate, deathdate, active, createdat, updatedat) VALUES (5, 1, 'E', 'Lucas', 'Pereira', 'M', '1998-09-12', NULL, TRUE, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP);
+2026-12-11 08:16:28.378 [main] DEBUG eclipselink.logging.sql: INSERT INTO public.persons (id, version, person_type, firstname, lastname, gender, birthdate, deathdate, active, createdat, updatedat) VALUES (6, 1, 'E', 'Alex', 'Santos', 'O', '1992-05-19', NULL, TRUE, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP);
+2026-12-11 08:16:28.379 [main] DEBUG eclipselink.logging.sql: -- Inserting into the child table (employees)
+2026-12-11 08:16:28.379 [main] DEBUG eclipselink.logging.sql: INSERT INTO public.employees (id, hiringdate, register, salary, department_id) VALUES (1, '2015-02-10', 'EMP-101', 12500.00, 1);
+2026-12-11 08:16:28.381 [main] DEBUG eclipselink.logging.sql: INSERT INTO public.employees (id, hiringdate, register, salary, department_id) VALUES (2, '2018-06-01', 'EMP-102', 9200.00, 1);
+2026-12-11 08:16:28.381 [main] DEBUG eclipselink.logging.sql: INSERT INTO public.employees (id, hiringdate, register, salary, department_id) VALUES (3, '2020-09-15', 'EMP-103', 6800.00, 2);
+2026-12-11 08:16:28.382 [main] DEBUG eclipselink.logging.sql: INSERT INTO public.employees (id, hiringdate, register, salary, department_id) VALUES (4, '2022-03-20', 'EMP-104', 4500.00, 2);
+2026-12-11 08:16:28.382 [main] DEBUG eclipselink.logging.sql: INSERT INTO public.employees (id, hiringdate, register, salary, department_id) VALUES (5, '2024-11-05', 'EMP-105', 3100.00, 3);
+2026-12-11 08:16:28.383 [main] DEBUG eclipselink.logging.sql: INSERT INTO public.employees (id, hiringdate, register, salary, department_id) VALUES (6, '2025-08-01', 'EMP-106', 5500.00, 3);
+2026-12-11 08:16:28.383 [main] DEBUG eclipselink.logging.sql: -- 4. Inserting initial emails (person_emails)
+2026-12-11 08:16:28.384 [main] DEBUG eclipselink.logging.sql: INSERT INTO public.person_emails (person_id, email) VALUES (1, 'carlos.mendes@company.com');
+2026-12-11 08:16:28.385 [main] DEBUG eclipselink.logging.sql: INSERT INTO public.person_emails (person_id, email) VALUES (1, 'cmendes.tech@mail.com');
+2026-12-11 08:16:28.385 [main] DEBUG eclipselink.logging.sql: INSERT INTO public.person_emails (person_id, email) VALUES (2, 'mariana.costa@company.com');
+2026-12-11 08:16:28.386 [main] DEBUG eclipselink.logging.sql: INSERT INTO public.person_emails (person_id, email) VALUES (3, 'roberto.almeida@company.com');
+2026-12-11 08:16:28.386 [main] DEBUG eclipselink.logging.sql: INSERT INTO public.person_emails (person_id, email) VALUES (4, 'fernanda.oliveira@company.com');
+2026-12-11 08:16:28.387 [main] DEBUG eclipselink.logging.sql: INSERT INTO public.person_emails (person_id, email) VALUES (5, 'lucas.pereira@company.com');
+2026-12-11 08:16:28.387 [main] DEBUG eclipselink.logging.sql: INSERT INTO public.person_emails (person_id, email) VALUES (6, 'alex.santos@company.com');
+2026-12-11 08:16:28.388 [main] DEBUG eclipselink.logging.sql: -- 5. Inserting initial phones (person_phones)
+2026-12-11 08:16:28.388 [main] DEBUG eclipselink.logging.sql: INSERT INTO public.person_phones (person_id, phone_type, phone_number) VALUES (1, 'M', '+55 19 99101-1001');
+2026-12-11 08:16:28.389 [main] DEBUG eclipselink.logging.sql: INSERT INTO public.person_phones (person_id, phone_type, phone_number) VALUES (1, 'W', '+55 19 3201-1001');
+2026-12-11 08:16:28.390 [main] DEBUG eclipselink.logging.sql: INSERT INTO public.person_phones (person_id, phone_type, phone_number) VALUES (2, 'M', '+55 19 99102-2002');
+2026-12-11 08:16:28.390 [main] DEBUG eclipselink.logging.sql: INSERT INTO public.person_phones (person_id, phone_type, phone_number) VALUES (3, 'M', '+55 19 99103-3003');
+2026-12-11 08:16:28.391 [main] DEBUG eclipselink.logging.sql: INSERT INTO public.person_phones (person_id, phone_type, phone_number) VALUES (4, 'W', '+55 19 3204-4004');
+2026-12-11 08:16:28.391 [main] DEBUG eclipselink.logging.sql: INSERT INTO public.person_phones (person_id, phone_type, phone_number) VALUES (5, 'M', '+55 19 99105-5005');
+2026-12-11 08:16:28.392 [main] DEBUG eclipselink.logging.sql: INSERT INTO public.person_phones (person_id, phone_type, phone_number) VALUES (6, 'M', '+55 19 99106-6006');
+2026-12-11 08:16:28.394 [main] INFO  com.jpaeffective.config.JpaUtils: EntityManagerFactory and HikariCP pool successfully started.
+2026-12-11 08:16:28.576 [jpa-shutdown-hook] INFO  com.jpaeffective.config.JpaUtils: Shutdown hook activated. Closing JPA and HikariCP resources.
+2026-12-11 08:16:28.576 [jpa-shutdown-hook] DEBUG eclipselink.logging.connection: disconnect
+2026-12-11 08:16:28.576 [jpa-shutdown-hook] DEBUG eclipselink.logging.connection: /file:/D:/eclipse-workspace/jpaeffective/target/classes/_jpaeffectivePU_nonJtaDataSource=872340040 logout successful
+2026-12-11 08:16:28.576 [jpa-shutdown-hook] INFO  com.jpaeffective.config.JpaUtils: EntityManagerFactory successfully closed.
+2026-12-11 08:16:28.577 [jpa-shutdown-hook] INFO  com.zaxxer.hikari.HikariDataSource: JpaEffectivePool - Shutdown initiated...
+2026-12-11 08:16:28.577 [jpa-shutdown-hook] DEBUG com.zaxxer.hikari.pool.HikariPool: JpaEffectivePool - Before shutdown stats (total=3/15, idle=3/3, active=0, waiting=0)
+2026-12-11 08:16:28.578 [JpaEffectivePool:connection-closer] DEBUG com.zaxxer.hikari.pool.PoolBase: JpaEffectivePool - Closing connection org.postgresql.jdbc.PgConnection@16da476c: (connection evicted)
+2026-12-11 08:16:28.579 [JpaEffectivePool:connection-closer] DEBUG com.zaxxer.hikari.pool.PoolBase: JpaEffectivePool - Closing connection org.postgresql.jdbc.PgConnection@1e9fc763: (connection evicted)
+2026-12-11 08:16:28.579 [JpaEffectivePool:connection-closer] DEBUG com.zaxxer.hikari.pool.PoolBase: JpaEffectivePool - Closing connection org.postgresql.jdbc.PgConnection@1467ac13: (connection evicted)
+2026-12-11 08:16:28.579 [jpa-shutdown-hook] DEBUG com.zaxxer.hikari.pool.HikariPool: JpaEffectivePool - After  shutdown stats (total=0/15, idle=0/3, active=0, waiting=0)
+2026-12-11 08:16:28.579 [jpa-shutdown-hook] INFO  com.zaxxer.hikari.HikariDataSource: JpaEffectivePool - Shutdown completed.
+2026-12-11 08:16:28.579 [jpa-shutdown-hook] INFO  com.jpaeffective.config.JpaUtils: HikariCP DataSource successfully closed.

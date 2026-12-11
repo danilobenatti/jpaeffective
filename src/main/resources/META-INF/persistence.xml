@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence version="3.2" xmlns="https://jakarta.ee/xml/ns/persistence"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="https://jakarta.ee/xml/ns/persistence https://jakarta.ee/xml/ns/persistence/persistence_3_2.xsd">
+	<persistence-unit name="jpaeffectivePU" transaction-type="RESOURCE_LOCAL">
+		<description>JPA Study with Java 25, EclipseLink 5 and HikariCP</description>
+		<provider>org.eclipse.persistence.jpa.PersistenceProvider</provider>
+		<class>com.jpaeffective.model.Person</class>
+		<class>com.jpaeffective.model.Employee</class>
+		<class>com.jpaeffective.model.converter.GenderConverter</class>
+		<class>com.jpaeffective.model.Department</class>
+		<properties>
+
+			<!-- 1. DIALECT & DATA SOURCE BEHAVIOR (HIKARICP) -->
+			<property name="eclipselink.target-database" value="org.eclipse.persistence.platform.database.PostgreSQL10Platform" />
+			<property name="eclipselink.jdbc.native-sql" value="true" />
+			<property name="eclipselink.jdbc.bind-parameters" value="true" />
+			<property name="eclipselink.jdbc.fetch-size" value="50" />
+			<!-- Kept as 'false' to match the Postgres 'snake_case' standard -->
+			<property name="eclipselink.jdbc.uppercase-columns" value="false" />
+			<!-- Binds the connection exclusively to the transaction cycle in the RESOURCE_LOCAL environment -->
+			<property name="eclipselink.jdbc.exclusive-connection.mode" value="Transactional" />
+
+			<!-- 2. BATCH WRITING SETTINGS (BATCH INGESTION) -->
+			<!-- Defines the use of native JDBC batching and the optimal size for grouping commands -->
+			<property name="eclipselink.jdbc.batch-writing" value="JDBC" />
+			<property name="eclipselink.jdbc.batch-writing.size" value="50" />
+			<!-- Orders database writes by table and primary key to maximize JDBC batch grouping and prevent deadlocks -->
+			<property name="eclipselink.order-updates" value="true" />
+			<!-- Keeps accumulated changes in memory, dispatching the batch of unified commands only upon commit -->
+			<property name="eclipselink.persistence-context.flush-mode" value="commit" />
+
+			<!-- 3. DATA CONSISTENCY AND L2 CACHE -->
+			<!-- Disables the global shared L2 cache to prevent stale data across distinct threads during console tests -->
+			<!-- This prevents Thread A from reading stale cached data while Thread B has just updated the physical database -->
+			<property name="eclipselink.cache.shared.default" value="false" />
+			<property name="eclipselink.cache.type.default" value="Weak" />
+
+			<!-- 4. SCHEMA GENERATION (DDL) -->
+			<property name="jakarta.persistence.schema-generation.database.action" value="drop-and-create" />
+			<property name="jakarta.persistence.schema-generation.scripts.action" value="drop-and-create" />
+			<property name="jakarta.persistence.schema-generation.create-source" value="metadata-then-script" />
+			<property name="jakarta.persistence.schema-generation.drop-source" value="script-then-metadata" />
+			<property name="jakarta.persistence.schema-generation.create-script-source" value="META-INF/create.sql" />
+			<property name="jakarta.persistence.schema-generation.drop-script-source" value="META-INF/drop.sql" />
+			<property name="jakarta.persistence.sql-load-script-source" value="META-INF/initial-data.sql" />
+
+			<property name="jakarta.persistence.schema-generation.scripts.create-target" value="create-schema.sql" />
+			<property name="jakarta.persistence.schema-generation.scripts.drop-target" value="drop-schema.sql" />
+			<property name="eclipselink.ddl-generation.output-mode" value="both" />
+			<property name="eclipselink.application-location" value="./src/main/resources/ddl" />
+
+			<!-- 5. SQL EXECUTION, LOGS AND AUDITING -->
+			<!-- Direciona os logs do EclipseLink para o SLF4J (Log4j2) -->
+			<property name="eclipselink.logging.logger" value="org.eclipse.persistence.logging.slf4j.SLF4JLogger" />
+			<!-- Nível geral de log do EclipseLink (INFO, FINE, FINER, FINEST) -->
+			<property name="eclipselink.logging.level" value="FINE" />
+			<property name="eclipselink.logging.level.sql" value="FINEST" />
+			<property name="eclipselink.logging.level.transaction" value="FINEST" />
+			<property name="eclipselink.logging.level.connection" value="FINE" />
+			<property name="eclipselink.logging.level.sequencing" value="FINE" />
+			<property name="eclipselink.logging.level.query" value="FINE" />
+			<property name="eclipselink.logging.level.cache" value="FINE" />
+			<!-- Exibe os valores reais dos parâmetros (bind) em vez de '?' -->
+			<property name="eclipselink.logging.parameters" value="true" />
+			<!-- Formata informações úteis no log -->
+			<property name="eclipselink.logging.thread" value="false" />
+			<property name="eclipselink.logging.timestamp" value="false" />
+			<property name="eclipselink.logging.session" value="true" />
+			<property name="eclipselink.logging.exceptions" value="true" />
+
+			<property name="eclipselink.weaving" value="static" />
+
+		</properties>
+	</persistence-unit>
+</persistence>

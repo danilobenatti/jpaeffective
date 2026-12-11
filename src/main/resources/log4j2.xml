@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="WARN" shutdownHook="disable" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns="https://logging.apache.org/xml/ns"
+	xsi:schemaLocation=" https://logging.apache.org/xml/ns https://logging.apache.org/xml/ns/log4j-config-2.xsd">
+	<Properties>
+		<Property name="LOG_PATTERN"
+			value="%highlight{%d{yyyy-MM-dd HH:mm:ss.SSS}{GMT-3} [%t] %-5level %logger{36}: %m%n%throwable}" />
+		<Property name="FILE_PATTERN"
+			value="%d{yyyy-MM-dd HH:mm:ss.SSS}{GMT-3} [%t] %-5level %logger{36}: %m%n%throwable" />
+	</Properties>
+	<Appenders>
+		<Console name="CONSOLE" target="SYSTEM_OUT">
+			<PatternLayout pattern="${LOG_PATTERN}" />
+		</Console>
+		<RollingFile name="FILE" fileName="logs/jpaeffective.log"
+			filePattern="logs/jpaeffective-%d{yyyy-MM-dd}-%i.log.gz">
+			<PatternLayout pattern="${FILE_PATTERN}" />
+			<DefaultRolloverStrategy max="5" />
+			<Policies>
+				<SizeBasedTriggeringPolicy size="200KB" />
+			</Policies>
+		</RollingFile>
+	</Appenders>
+	<Loggers>
+		<Logger name="eclipselink.logging.transaction" level="DEBUG" />
+		<Logger name="eclipselink.logging.connection" level="ALL" />
+		<Logger name="eclipselink.logging.sequencing" level="DEBUG" />
+		<Logger name="eclipselink.logging.query" level="DEBUG" />
+		<Logger name="eclipselink.logging.cache" level="DEBUG" />
+		<Logger name="eclipselink.logging.sql" level="ALL" />
+		<Logger name="org.eclipse.persistence.session.sql" level="ALL" />
+		<Logger name="org.eclipse.persistence.session.connection" level="ALL" />
+	<Logger name="com.jpaeffective" level="ALL" />
+	<Logger name="com.zaxxer.hikari" level="ALL" />
+		<Root level="INFO">
+			<AppenderRef ref="CONSOLE" />
+			<AppenderRef ref="FILE" />
+		</Root>
+	</Loggers>
+</Configuration>
